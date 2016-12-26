@@ -6,3 +6,12 @@ Le texte défilant doit être **entouré** des balises [texte_defilant] et [/tex
 
     [texte_defilant]Mon texte défilant[/texte_defilant]
 
+Formatage
+Le texte défilant peut être formaté comme n'importe quel article : gras, italique, couleur spécifique.
+
+Publication
+Comme les autres post il peut être publié ou mis en mode brouillon (ainsi il n'est pas visible)
+**Si il y a plusieurs articles de texte défilant pour une même page, c'est l'article le plus récent qui sera affiché**
+
+1. Créer un nouvel article
+![tableau de bord go electric wordpress](https://cloud.githubusercontent.com/assets/2714223/21481401/8f353510-cb3d-11e6-87b8-6cff5cf9e474.png)
