@@ -15,3 +15,7 @@ Comme les autres post il peut être publié ou mis en mode brouillon (ainsi il n
 
 1. Créer un nouvel article
 ![tableau de bord go electric wordpress](https://cloud.githubusercontent.com/assets/2714223/21481401/8f353510-cb3d-11e6-87b8-6cff5cf9e474.png)
+1. Rédiger l'article
+    1. Bien encadrer le texte par les balises
+    1. Bien choisir la catégorie
+![modifier l article go electric wordpress](https://cloud.githubusercontent.com/assets/2714223/21481400/8f2f99ca-cb3d-11e6-9140-ec87861550ba.png)
