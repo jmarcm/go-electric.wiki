@@ -15,6 +15,7 @@ Comme les autres post il peut être publié ou mis en mode brouillon (ainsi il n
 
 ### Options
 - Spécifier la couleur d'arrière-plan dans la balise ouvrante rajouter background="*code_hexadécimal_de_la_couleur*"
+[Choisir le code couleur](http://www.code-couleur.com/)
 
 `[texte_defilant background="#fff"]La vraie générosité envers l’avenir consiste à tout donner au présent.[/texte_defilant]`
 
